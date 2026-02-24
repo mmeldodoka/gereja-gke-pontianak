@@ -1,0 +1,9 @@
+body{
+   background-color: #1a3c6e;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   text-align: center;
+   font-size: 12px;
+   background-color: rgba(0, 0, 0, 0.397); /* Background hitam dengan transparansi */
+}
